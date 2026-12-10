@@ -1,0 +1,24 @@
+# Private configuration and encryption keys
+.env
+.env.*
+!.env.example
+complaintpro_secret.php
+/private/
+
+# Database backups
+*.sql
+
+# Backup files and archives
+*.zip
+*.bak
+
+# Logs
+*.log
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.tmp
+Thumbs.db
+.DS_Store
